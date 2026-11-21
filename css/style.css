@@ -1,11 +1,4 @@
-/* Wellnest landing-page starter.
-Students: make small, focused changes and test at mobile and desktop widths.
 
-CSS reading tip: each rule starts with a selector (the thing to style), followed
-by declarations in braces. Each declaration is written as property: value;.
-For example, `color: var(--ink);` uses the shared ink colour defined below. */
-/* DESIGN TOKENS: reusable values live here. Change a token once to update it
-everywhere it is used, instead of hunting through every section. */
 :root {
   --ink: #173c37;
   --ink-soft: #526b66;
@@ -25,9 +18,6 @@ everywhere it is used, instead of hunting through every section. */
   color-scheme: light;
 }
 
-/* BASE RULES: these settings apply to the whole page unless a later rule overrides them. */
-/* Include padding and borders inside an element's stated width and height.
-This makes sizing boxes much easier to predict. */
 * {
   box-sizing: border-box;
 }
@@ -57,8 +47,6 @@ a:focus-visible {
   border-radius: 3px;
 }
 
-/* A centered content wrapper: use the smaller of the maximum width or the
-available screen width with 64px total breathing room at the sides. */
 .container {
   width: min(var(--container), calc(100% - 64px));
   margin-inline: auto;
@@ -84,7 +72,6 @@ available screen width with 64px total breathing room at the sides. */
   transform: translateY(0);
 }
 
-/* HEADER: flexbox keeps the logo, navigation, and action links aligned in one row. */
 .site-header {
   position: relative;
   z-index: 2;
@@ -179,14 +166,12 @@ available screen width with 64px total breathing room at the sides. */
   font-size: 13px;
 }
 
-/* HERO: a two-column grid pairs the introductory text with a CSS-drawn illustration. */
 .hero {
   overflow: hidden;
   padding-top: 72px;
   padding-bottom: 85px;
 }
 
-/* `fr` units share available space; the second column is slightly narrower. */
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr .94fr;
@@ -448,7 +433,6 @@ h1 span, h2 span {
   text-transform: uppercase;
 }
 
-/* INTRODUCTION: a simple two-column layout for the section heading and supporting copy. */
 .intro {
   padding-block: 76px;
   background: var(--white);
@@ -480,7 +464,6 @@ h1 span, h2 span {
   font-size: 16px;
 }
 
-/* CARE CARDS: CSS Grid makes three equal columns on wide screens. */
 .care {
   background: var(--cream);
 }
@@ -500,7 +483,6 @@ h1 span, h2 span {
   font-size: 14px;
 }
 
-/* `repeat(3, 1fr)` creates three equal-width columns. */
 .care-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -574,7 +556,6 @@ h1 span, h2 span {
   font-weight: 700;
 }
 
-/* HOW IT WORKS: the visual and numbered steps sit side by side on larger screens. */
 .how {
   background: var(--white);
 }
@@ -640,7 +621,6 @@ h1 span, h2 span {
   color: var(--ink-soft);
 }
 
-/* The ordered list remains semantic HTML; CSS only controls its visual spacing. */
 .steps {
   display: grid;
   gap: 17px;
@@ -680,7 +660,6 @@ h1 span, h2 span {
   font-size: 13px;
 }
 
-/* CONTACT: the dark panel gives the final call to action extra visual emphasis. */
 .contact {
   padding-top: 42px;
   padding-bottom: 95px;
@@ -729,7 +708,6 @@ h1 span, h2 span {
   background: #e7f0e9;
 }
 
-/* FOOTER: keep secondary links and small print visually quieter than the main content. */
 .site-footer {
   padding-block: 37px 19px;
   background: #f1f3ef;
@@ -778,9 +756,7 @@ h1 span, h2 span {
   font-size: 10px;
 }
 
-/* TABLET AND SMALL LAPTOPS: tighten spacing before the layout becomes a single column. */
 @media (max-width: 900px) {
-  /* Rules inside a media query apply only when the viewport is 900px wide or less. */
   .container {
     width: min(var(--container), calc(100% - 48px));
   }
@@ -824,9 +800,7 @@ h1 span, h2 span {
 
 }
 
-/* PHONES: stack the main grids, reduce spacing, and let navigation wrap below the logo. */
 @media (max-width: 680px) {
-  /* At phone size, the page stacks content instead of squeezing desktop columns. */
   .container {
     width: calc(100% - 40px);
   }
@@ -994,7 +968,6 @@ h1 {
 
 }
 
-/* ACCESSIBILITY: respect a visitor setting that asks for less motion. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;
